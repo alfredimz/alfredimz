@@ -1,0 +1,210 @@
+body {
+background-image:url(imagenes/fondo2.jpg);
+background-repeat:repeat;
+padding-top: 15px;
+}
+
+#contenedor{
+	width:700px;
+	text-align:left;
+	margin: 10px auto;
+}
+
+#cabeza{
+	
+	height: 100px;
+	background-color: #279ed8;
+	border: 5px solid #000000;
+	padding:5px;
+	border-radius: 10px;
+	box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-webkit-box-sizing:border-box;
+	
+}
+
+#logoder{
+	float:right;
+}
+
+#logoizq{
+	float:left;
+}
+
+#contenidoprincipal{
+	padding-top: 2px;
+	margin-top: 5px;
+	padding-bottom: 8px;
+	margin-bottom:5px;
+	width: 700px;
+	height: auto;
+	background-color:transparent;
+	background-image:url(imagenes/transpBlack75.png);
+	background-attachment:fixed;
+	background-position:center;
+	background-repeat:repeat;
+}
+
+#amigo1{
+	width:690px;
+	height:200px;
+padding-top: 8px;
+margin-top: 5px;
+margin-right:8px;
+box-sizing: border-box;
+-moz-box-sizing: border-box;
+-webkit-box-sizing:border-box;
+}
+
+#amigo2{
+	width:690px;
+	height:200px;
+	padding-top:8px;
+margin-top: 8px;
+margin-left: 8px;
+box-sizing: border-box;
+-moz-box-sizing: border-box;
+-webkit-box-sizing:border-box;
+
+}
+
+#amigo3{
+	width:690px;
+	height:200px;
+margin-top: 5px;
+margin-right:8px;
+padding-top:8px;
+box-sizing: border-box;
+-moz-box-sizing: border-box;
+-webkit-box-sizing:border-box;
+
+}
+
+#amigo4{
+width:690px;
+	height:200px;
+margin-top: 8px;
+margin-left: 8px;
+padding-top:8px;
+box-sizing: border-box;
+-moz-box-sizing: border-box;
+-webkit-box-sizing:border-box;
+
+}
+
+#amigo5{
+	width:690px;
+	height:200px;
+margin-top: 5px;
+margin-right:8px;	
+padding-bottom:8px;
+box-sizing: border-box;
+-moz-box-sizing: border-box;
+-webkit-box-sizing:border-box;
+
+}
+
+#pie{
+	height: 100px;
+	background-color: #279ed8;
+	border: 5px solid #000000;
+	padding:5px;
+	border-radius: 10px;
+	box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-webkit-box-sizing:border-box;
+	
+}
+.texto1{
+	text-align:justify;
+	float:right;
+	width:500px;
+    background-color: #009f00;
+	border: 5px solid #FFFFFF;
+	padding:5px;
+	border-radius: 10px;
+	box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-webkit-box-sizing:border-box;
+}
+
+.texto2{
+	text-align:justify;
+	width:500px;
+	float: left;
+	width:500px;
+	border: 5px solid #ffffff;
+    background-color: #ff962d;
+	padding:5px;
+	border-radius: 10px;
+	box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-webkit-box-sizing:border-box;
+	
+}
+
+.foto1{
+	
+	float:left;
+	margin-left: 20px;
+	border:5px solid #FFFFFF;
+	border-top-right-radius: 15px;
+	border-bottom-left-radius:15px;
+}
+
+.foto2{
+	float:right;
+	margin-right:20px;
+	border:5px solid #FFFFFF;
+	border-bottom-right-radius: 15px;
+	border-top-left-radius:15px;
+}
+
+.nofloat{
+	clear:both;
+}
+
+
+#titulo{
+	
+	color:#000000;
+	font-family:"Georgia" ;
+	vertical-align: middle;
+	font-size: 30px;
+	text-align:center;
+	letter-spacing: 3px;
+	font-weight: bold;
+	color: #000080;
+	
+}
+
+.nombres{
+	font-style: italic;
+	font-size: 15px;
+	font-family:"Trebuchet MS";
+	font-weight: bold;
+	text-align: center;
+	color:#000000;
+}
+
+.nombres:hover{
+	color:#ffffff;
+}
+
+.texto3 {
+	font-family:"Verdana";
+	font-size:12px;
+	
+	
+}
+
+.sermon{
+	font-family:"Century Gothic";
+	font-size:14px;
+	text-align:center;
+	vertical-align:middle;
+}
+
+#validator{
+	float:right;
+}

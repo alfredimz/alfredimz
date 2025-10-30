@@ -1,0 +1,67 @@
+@font-face{
+	font-family:"BurdinCasual";
+	src:url(../fonts/BurbinCasualNC.ttf) format("truetype");
+}
+
+@font-face{
+	font-family:"ClaireHand";
+	src: url(../fonts/ClaireHandRegular.otf) format("opentype");
+}
+
+@font-face{
+	font-family:"FromWhereYouAre";
+	src: url(../fonts/FromWhereYouAre.ttf) format("truetype");
+}
+
+@font-face{
+	font-family:"Helwoodica";
+	src: url(../fonts/Helwoodica.otf) format("opentype");
+}
+
+h1{
+	font-family:"FromWhereYouAre";
+	margin:2px;
+	color:#FFFFFF ;
+	letter-spacing: 3px;
+	font-size:40px;
+}
+
+h2{
+	font-family:"Helwoodica";
+	font-size:30px;
+	color:#FFFFFF;
+	font-weight:bolder;
+	text-align:center;
+	letter-spacing: 2px;
+}
+
+h3{
+	font-family:"Helwoodica";
+	font-size: 30px;
+	text-align:center;
+	margin:2px;
+}
+
+
+
+h4{
+	font-family:"ClaireHand";
+	font-size: 18px;
+}
+
+#contenedor{
+	font-family:"Century Gothic";
+}
+
+#titulomenu{
+	font-family:"FromWhereYouAre";
+	color:#FFFFFF;
+	text-align:center;
+	font-size:30px;
+}
+
+#menu{
+	font-family:"ClaireHand";
+	font-size: 18px;
+	font-weight:bolder;
+}

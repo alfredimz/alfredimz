@@ -1,0 +1,163 @@
+body {
+
+background-image:url(imagenes/fondo4.jpg);
+background-repeat:repeat;
+padding-top: 15px;
+background-position:center;
+}
+
+#cabecera{
+	height: 150px;
+	background-color: #ffffff;
+}
+
+#logo{
+	float:right;
+	padding-top: 1px;
+	padding-right:1px;
+}
+
+p{
+	font-family:"Franklin Gothic Book";
+	color:#FFFFFF;
+}
+#logo1{
+	width: 160px;
+	height: 140px;
+}
+
+#titulo{
+	width: 200px;
+	padding-top:2px;
+	font-family:"Lucida Sans Typewriter";
+	font-size:x-large;
+	color:#0000a0;
+}
+
+
+#contenido{
+	margin: 5px auto;
+	text-align: left;
+	width:710px;
+}
+
+#contenidocentral{
+	padding: 10px 10px;
+	width: 690px;
+	height: auto;
+	background-color:transparent;
+	background-image:url(imagenes/transpBlack75.png);
+	background-attachment:fixed;
+	background-position:center;
+	background-repeat:repeat;
+}
+
+#datos{
+	padding-top:1px;
+	padding-right:1px;
+	text-align:right;
+	float:left;
+	width:300px;
+	height:300px;
+}
+#foto{
+	float:right;
+	padding-top: 1px;
+	padding-left:1px;
+}
+
+#introduccion{
+	width:300px;
+	height:300px;
+	float:right;
+	padding-right:1px;
+	padding-top:1px;
+	font-size:large;
+	margin: 0px auto;
+	font-family:"Rockwell Condensed" ;
+	color:#FFFFFF;
+	font-size:xx-large ;
+}
+#foto{
+	float:left;
+	
+}
+#texto1{
+	font-family:"Franklin Gothic Heavy" ;
+	color:#FFFFFF;
+	font-size:medium ;
+	
+}
+#situacion{
+	width:550px;
+	padding-top:350px;
+	vertical-align:middle;
+	padding-left: 100px;
+	font-family:"Bodoni MT Black" ;
+}
+
+
+#pie{
+	height:45px;
+	background-color:#6699CC;
+	text-align: center;
+}
+
+.nofloat{
+	clear:both;
+}
+
+h1{
+	color:#808080;
+	
+}
+
+h2{
+	
+	color:#00ffff;
+}
+
+h3{
+	
+	color:#D0DAFD;
+}
+
+h4{
+	
+	color:#73bf81;
+}
+table {
+font-family: "Lucida Sans Unicode", "Lucida Grande", Sans-Serif;
+font-size: 16px;
+width: 480px;
+text-align: left;
+
+border: 5px solid #FFFFFF;
+margin: 20px;
+font-weight:bold;
+}
+
+th {
+font-weight: normal;
+font-size: 16px;
+
+color: #FFFFFF;
+border-bottom: 5px dashed #69C;
+padding: 12px 17px;
+}
+
+td {
+color: #6699CC;
+padding: 7px 17px;
+}
+
+tbody {
+display: table-row-group;
+vertical-align: middle;
+border-color: inherit;
+}
+
+ tr:hover td{
+ 	color:#000000;
+ 	background:#d0dafd;
+ 	}

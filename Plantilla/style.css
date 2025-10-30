@@ -1,0 +1,150 @@
+
+body {
+
+background-image:url(imagenes/fondo5.jpg);
+background-repeat:repeat;
+padding-top: 15px;
+
+}
+
+
+#contenido{
+	margin: 5px auto;
+	text-align:left;
+	width:710px;
+	
+}
+
+#encabezado{
+	background-image:url(imagenes/transpOrange90.png);
+	background-repeat:repeat;
+	height:120px;
+	border: 4px solid #000000;
+	border-radius:10px;
+	
+}
+
+h1{
+	font-size: 30px;
+	font-family:"Comic Sans MS";
+	color: #000000;
+}
+img{
+
+
+}
+
+#titulo{
+	color:#FF8000;
+	position:relative;
+	left:35px;
+	font-size:36px;
+	font-family:"Franklin Gothic Medium";
+	text-align:center;
+	
+}
+
+
+
+#fotoder{
+	
+	float:right;
+	
+}
+
+#fotoizq{
+	
+	float:left;
+}
+
+#menu{
+	text-align:center;
+	word-spacing:45px;
+	background-image:url(imagenes/transpOrange90.png)
+}
+
+#lista{
+	padding: 0;
+}
+
+#lista li{
+	display: inline;
+}
+
+
+#lista li a{
+	font-family: Arial;
+	font-size:15px;
+	color: #ffffff;
+	text-decoration: none;
+	float:none;
+	padding:10px;
+	background-color: #2175bc;
+}
+
+#lista li a:hover{
+	background-color: #2586d7;
+	padding-top:12px;
+	padding-bottom:12px;
+}
+
+#cuerpo{
+	margin:7px;
+	padding:7px;
+	height: auto;
+	background-image:url(imagenes/transpBlack75.png);
+	background-repeat:repeat;
+	border-radius: 10px;
+	border: 5px solid #ff8040;
+}
+
+h2{
+	font-size: 25px;
+	font-family:"Comic Sans MS";
+	color: #ffffff;
+	text-align:center;
+}
+#elementos{
+	
+}
+#elementos li{
+	font-family:"Century Gothic" ;
+	color:#ffffff;
+	font-size: 18px;
+}
+
+#elementos li a{
+	color:#2175BC;
+}
+
+#cuerpo{
+	height: 1000px;
+}
+
+#piepagina{
+	background-image:url(imagenes/transpOrange90.png);
+	background-repeat:repeat;
+	height:100px;
+	border: 4px solid #000000;
+	border-radius:10px;
+}
+
+#validator{
+	float:right;
+	
+}
+#recomendacion{
+	font-size:15px;
+	padding:10px;
+	color: #000000;
+	font-weight:900;
+	float:left;
+}
+
+#datos{
+	text-align:center;
+	color:#FFFFFF;
+	font-size:18px;
+	
+}
+

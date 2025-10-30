@@ -1,0 +1,207 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" >
+        <meta name="Escolar" content="ejemplo,html,practica" >
+        <meta name="Robots" content="all">
+        <meta http-equiv="Window-target" content="_top" >
+        <link rel="stylesheet" href="estilos/style_formato_selectores.css" type="text/css">
+    </head>
+	<body>
+		<div id="contenido">
+			<div id="tiutlocss">
+				<h1>CSS Selectores</h1>
+			</div>
+			<div id="contenidoprincipal">
+				
+				<div class="contenedorpropiedad">
+					<div class="propiedad"><h2>Selector identificador</h2></div>
+					<div class="explicacion">Selecciona cualquier elemento de la p&aacute;gina cuyo atributo
+						id sea igual al proporcionado</div>
+						<div class="etiqueta">  Estrucutura&#58; <br>
+							&#35;identificador &#123; propiedad&#59; &#125;
+						</div>
+					
+					
+					<div class="aplicacion"> 
+						<p id="ejemploidentificador">
+							&#46;principal &#123; <br> 
+							margin&#58;0&#59; <br> 
+							padding&#58;0&#59; <br> &#125;
+						</div>
+				</div>
+				
+				<div class="contenedorpropiedad">
+					<div class="propiedad"><h2>Selector clase</h2></div>
+					<div class="explicacion">Selecciona cualquier elemento de la p&aacute;gina cuyo atributo
+						class sea igual al proporcionado</div>
+						<div class="etiqueta">  Estrucutura&#58; <br>
+							&#46;clase &#123; propiedad&#59; &#125;
+						</div>
+					
+					
+					<div class="aplicacion"> 
+						<p id="ejemploclase">
+							&#46;destacado &#123; <br> 
+							margin&#58;0&#59; <br> 
+							padding&#58;0&#59; <br> &#125;
+						</div>
+				</div>
+				<div class="contenedorpropiedad">
+					<div class="propiedad"><h2>Selector universal</h2></div>
+					<div class="explicacion">Se utiliza para seleccionar todos los elementos.</div>
+						<div class="etiqueta">  Estrucutura&#58; <br>
+							&#43; &#123; propiedad&#59; &#125;
+						</div>
+					
+					
+					<div class="aplicacion"> 
+						<p id="ejemplouniversal">
+							&#43; &#123; <br> 
+							margin&#58;0&#59; <br> 
+							padding&#58;0&#59; <br> &#125;
+						</div>
+				</div>
+				
+					<div class="contenedorpropiedad">
+					<div class="propiedad"><h2>Selector de tipo o etiqueta</h2></div>
+					<div class="explicacion">Selecciona todos los elementos de la
+						 p&aacute;gina cuya etiqueta HTML coincide con el valor del selector.</div>
+					
+					<div class="etiqueta"> Estructura&#58; <br>
+						etiqueta &#123; propiedad&#59; &#125;
+						</div>
+						
+					<div class="aplicacion">
+						<p id="ejemplotipo"> p &#123; <br> 
+							color&#58;red&#59; <br> 
+							font&#45;weight&#58;normal&#59; <br> &#125;</p>
+						 </div>
+				</div>
+				
+					<div class="contenedorpropiedad">
+					<div class="propiedad"><h2>Selector anidado</h2></div>
+					<div class="explicacion">Selecciona los elementos que se encuentran dentro
+						de otros elementos</div>
+					
+					<div class="etiqueta"> Estructura&#58; <br>
+						etiqueta etiqueta&#123; propiedad&#59; &#125;
+						</div>
+						
+					<div class="aplicacion"> 
+						<p id="ejemploanidado">p span&#123; <br> 
+							color&#58;red&#59; <br> 
+							font&#45;weight&#58;normal&#59; <br> &#125;</p>
+						</div>
+				</div>
+				
+					<div class="contenedorpropiedad">
+					<div class="propiedad"><h2>Selector de hijos</h2> </div>
+					<div class="explicacion">Selecciona un elemento que es hijo directo de otro 
+						elemento y se indica mediante el signo de mayor que.
+						</div>
+					
+					<div class="etiqueta"> Estructura&#58; <br>
+						etiqueta &gt; etiqueta&#123; propiedad&#59; &#125;</div>
+						
+					<div class="aplicacion"> 
+						<p id="ejemplohijo">
+							p &gt; span&#123; <br> 
+							color&#58;red&#59; <br> 
+							font&#45;weight&#58;normal&#59; <br> &#125;</p>
+						</div>
+				</div>
+				
+					<div class="contenedorpropiedad">
+					<div class="propiedad"><h2>Selector adyacente</h2> </div>
+					<div class="explicacion">Selecciona todos los elementos del elemento posterior
+						al signo de suma donde deben ser hermanos ambos elementos y el elemento 
+						posterior al signo de suma aparezca inmediatamente despues del elemento antecesor
+						al signo de suma en el c&oacute;digo HTML.</div>
+					
+					<div class="etiqueta"> Estructura&#58; <br>
+						etiqueta &#43; etiqueta&#123; propiedad&#59; &#125;</div>
+						
+					<div class="aplicacion"> 
+						<p id="ejemploadyacente"> h1 &#43; h2&#123; <br> 
+							color&#58;red&#59; <br> 
+							font&#45;weight&#58;normal&#59; <br> &#125;<br>
+							&lt;body&gt; 
+							&lt;h1&gt;Titulo&lt;&#47;h1&gt;<br>
+							&lt;h2&gt;Subt&iacute;tulo&lt;&#47;h2&gt;
+							
+							&lt;&#47;body&gt;
+							</p>
+						 </div>
+						</div>
+				
+				
+					<div class="contenedorpropiedad">
+					<div class="propiedad"><h2>Selector primer hijo</h2> </div>
+					<div class="explicacion">Selecciona &uacute;nicamente el primer hijo de su padre.</div>
+					
+					<div class="etiqueta"> 
+						Estructura&#58; <br>
+						etiqueta &#58;first&#45;child &#123; etiqueta&#123; propiedad&#59; &#125;
+						</div>
+						
+					<div class="aplicacion"> 
+						<p id="ejemplochild"> </p>
+						 #contenido h2&#58;first&#45;child &#123;<br> 
+							color&#58;red&#59; <br> 
+							font&#45;weight&#58;normal&#59; <br> &#125;<br>
+							&lt;div id&#61;&quot;contenido&quot; &gt;<br>
+							&lt;h2&gt;Titulo&lt;&#47;h1&gt;<br>
+							&lt;h2&gt;Subt&iacute;tulo&lt;&#47;h2&gt;
+							
+							&lt;&#47;div&gt;
+						 </div></div>
+				
+				
+					<div class="contenedorpropiedad">
+					<div class="propiedad"><h2>Selector de eventos</h2> </div>
+					<div class="explicacion">Para elementos que hacen hiperenlaces que se visitaron 
+						o no se han visitado o bien en el momento de colocarnos en ellos.</div>
+					
+					<div class="etiqueta">
+						Estructura&#58; <br>
+						etiqueta &#58;link &#123; etiqueta&#123; propiedad&#59; &#125;<br>
+						etiqueta &#58;visited &#123; etiqueta&#123; propiedad&#59; &#125;<br>
+						etiqueta &#58;active &#123; etiqueta&#123; propiedad&#59; &#125;<br>
+						etiqueta &#58;hover &#123; etiqueta&#123; propiedad&#59; &#125;
+					</div>
+						
+					<div class="aplicacion"> <p id="ejemploeventos"> 
+						a&#58;link &#123;<br> 
+							color&#58;red&#59; <br> 
+							text&#45;decoration&#58;none&#59; <br> &#125; </p>
+						 </div>
+				</div>
+				
+					<div class="contenedorpropiedad">
+					<div class="propiedad"><h2>Selector de atributos</h2> </div>
+					<div class="explicacion">Permite seleccionar elementos HTML en funci&oacute;n de sus atributos 
+						y&#47;o valores de esos atributos</div>
+					
+					<div class="etiqueta">
+						Estructura&#58; <br>
+						elemento &#91;atributo &#93;&#123; etiqueta&#123; propiedad&#59; &#125;<br>
+						elemento &#91;atributo&#61;&quot;valor&quot; &#93;&#123; etiqueta&#123; propiedad &#125;<br>
+						elemento &#91;atributo&#126;&#61;&quot;valor&quot; &#93;&#123; etiqueta&#123; propiedad &#125;<br>
+						 </div>
+						
+					<div class="aplicacion"> <p id="ejemploatributos"></p>
+						a &#91;class&#93;&#123; color&#123;blue&#59; &#125;<br>
+						a &#91;class&#61;&quot;externo&quot; &#93;&#123; color&#123; blue &#125;<br>
+						a &#91;class&#126;&#61;&quot;externo&quot; &#93;&#123; color&#123; blue &#125;
+					</div>
+				</div>
+				
+					
+					
+			</div>
+			
+		</div>
+	</body>
+</html>

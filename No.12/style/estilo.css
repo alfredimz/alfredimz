@@ -1,0 +1,188 @@
+@font-face{
+	font-family:"BurdinCasual";
+	src:url(../fuentes/BurbinCasualNC.ttf) format("truetype");
+}
+
+@font-face{
+	font-family:"ClaireHand";
+	src: url(../fuentes/ClaireHandRegular.otf) format("opentype");
+}
+
+@font-face{
+	font-family:"FromWhereYouAre";
+	src: url(../fuentes/FromWhereYouAre.ttf) format("truetype");
+}
+
+@font-face{
+	font-family:"Helwoodica";
+	src: url(../fuentes/Helwoodica.otf) format("opentype");
+}
+
+h1{
+	font-family:"FromWhereYouAre";
+	margin:2px;
+	color:#000;
+	text-shadow: 0.2em 0.5em 0.1em #008000,
+	             -0.3em 0.1em 0.1em #ff860d,
+	             0.4em -0.3em 0.1em #408080;
+	font-size:50px; 
+	letter-spacing:3px;
+}
+
+body {
+
+background-image:url(../imagenes/paper1.jpg);
+background-repeat:repeat;
+padding-top: 15px;
+}
+
+#contenedorprincipal{
+    
+	margin: 0px auto;
+	text-align:left;
+	width:1000px;	
+}
+
+#cabecera{
+	height:165px;
+	background-color:#fff;
+	border: 5px solid #000;
+	   border-radius:40px;
+	   margin-bottom:-5px;
+}
+#tituloprincipal{
+	float:left;
+	padding: 25px 0px 0px 200px;
+}
+#cuerpo{
+	background-color: #FFFFFF;
+	border: 5px solid #000;
+	background-image:url(../imagenes/paper.jpg);
+	padding:30px;
+}
+
+
+#cuerpo thead{
+	font-family:"Helwoodica";
+	
+}
+
+#tablahorario *{
+	text-align:center;
+	vertical-align:middle;
+}
+
+#tablahorario tbody{
+	font-family:"BurdinCasual";
+	
+}
+
+#tablahorario tbody td{
+		width:120px;
+		height:60px;
+		
+}
+#cuerpo tbody tr > td:first-child{
+	font-family:"Helwoodica";
+	width:150px;
+	
+}
+
+table tbody{
+	border-top:5px solid #000000;
+}
+
+.actividad{
+	background-image:url(../imagenes/transpOrange90.png);
+	background-repeat:repeat;
+	
+}
+
+
+.clases{
+		background-image:url(../imagenes/transpRed75.png);
+	background-repeat:repeat;
+	
+}
+
+ 
+
+.tarea{
+		background-image:url(../imagenes/transpLightBlue75.png);
+	background-repeat:repeat;
+}
+
+.trabajo{
+		background-image:url(../imagenes/transpYellow75.png);
+	background-repeat:repeat;
+
+}
+
+.biblioteca{
+	background-image:url(../imagenes/transpPurple75.png);
+	background-repeat:repeat;
+}
+
+.vacio{
+	background-image:url(../imagenes/transpGreenBlue75.png);
+	background-repeat:repeat;
+}
+#pie{
+	height:130px;
+	background-color:#fff;
+	   border-radius:30px;
+	   border: 5px solid #000;
+	   margin-top:-5px;
+}
+#imagenlibros{
+	position:relative;
+}
+#imagenlibrosabsoluta{
+	position:absolute;
+	left: 60px;
+}
+
+#imagentiempo{
+	position:relative;
+}
+#imagentiempoabsoluta{
+	position:absolute;
+	
+	right:60px;
+}
+
+#imagenluna{
+	position:relative;
+}
+#imagenlunaabsoluta{
+	position:absolute;
+	top:10px;
+	right:100px;
+}
+
+.nofloat{
+	clear:both;
+}
+
+#piepagina{
+	width:530px;
+	height:100px;
+	padding-left:250px;
+}
+
+#validator{
+	float:right;
+}
+
+#recomendacion{
+	float:left;
+	padding-top: 20px;
+	text-align: center;
+}
+
+#datos{
+	float:left;
+	left:40px;
+	text-align:center;
+	padding-left:70px;
+}

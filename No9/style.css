@@ -1,0 +1,108 @@
+body {
+background-image: url(imagenes/tree.gif);
+}
+
+#cabecera {
+	height: 125px;
+	border-top: 5px solid #000000;
+	border-bottom: 5px solid #000000;
+	background-image: url(imagenes/fondotop.gif);
+}
+
+#logocabecera {
+	float: right;
+	height: 100px;
+	width: 100px;
+	background-repeat: no-repeat;
+}
+
+#titulocabecera {
+
+	font-size: 25px;
+	font-family: "Century Gothic";
+	color: black;
+	text-align: center;
+	letter-spacing: 3px;
+	font-weight: 700;
+	color: #000;
+}
+
+#contenedorgeneral {
+	color:#fff;
+	width: 1400px;
+	height: auto;
+	margin: 10px auto;
+}
+
+
+#arbol {
+margin: 0 auto;
+text-align:center;
+background-image: url(imagenes/transpBrown75.png);
+background-repeat:repeat;
+border: 5px solid #000000;
+border-top-right-radius:25px;
+border-top-left-radius:25px;
+}
+
+td{
+width: 100px;
+height:100px;
+padding:5px;
+text-align:center;
+}
+
+.filanumero td{
+	height: 10px;
+}
+#P1{
+
+}
+.nofloat{
+	clear: both;
+}
+
+#pie{
+	text-align:center;
+	height: 100px;
+	border-top: 5px solid #000000;
+	border-bottom: 5px solid #000000;
+	background-image: url(imagenes/fondotop.gif);
+}
+
+.imagefamilia{
+	border-radius:3px;
+	border:3px solid #000000;
+}
+
+.flecha-up {
+	
+    width:0px;
+    height:0px;
+    border-left:45px solid transparent; 
+    border-right:45px solid transparent; 
+    border-top:25px solid #FFFFFF; 
+    font-size:0px;
+    line-height:0px;
+ }
+ 
+ hr{
+ 	border: 3px solid #FFFFFF;
+ 	
+ }
+ 
+ .tipofamiliar{
+ 	font-style: italic;
+ 	color:#00ff80;
+ }
+
+#validator{
+	float:right;
+	width:90px;
+	height:65px;
+	
+}
+
+#recomendacion{
+	float:left;
+}

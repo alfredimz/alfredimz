@@ -1,0 +1,198 @@
+
+body {
+
+background-image:url(../imagenes/fondo5.jpg);
+background-repeat:repeat;
+padding-top: 15px;
+
+}
+
+
+#contenido{
+	margin: 0px auto;
+	text-align:left;
+	width:1000px;
+}
+
+#encabezado{
+	background-image:url(../imagenes/transpBlack90.png);
+	background-repeat:repeat;
+	height:120px;
+	border: 4px solid #0000a0;
+	border-radius:10px;
+}
+
+
+#titulo{
+	color:#FF8000;
+	position:relative;
+	left:20px;
+	padding-top:20px;
+}
+
+
+
+#fotoder{
+	float:right;
+}
+
+#fotoizq{
+	float:left;
+}
+
+#titulomenu{
+	width:190px;
+	height:50px;
+	margin:5px;
+	padding:5px;
+}
+
+#lateralmenu{
+	margin:10px;
+	height:1000px;
+	background-image:url(../imagenes/transpBlack75.png);
+	float:left;
+	width:200px;
+	border-radius:10px;
+	border:5px solid #800000;
+	background-image:url(../imagenes/transpBlack75.png);
+}
+
+#titulomenu{
+
+	
+}
+
+#cuerpo{
+	margin:10px;
+	padding:10px;
+	background-image:url(../imagenes/transpBlack75.png);
+	background-repeat:repeat;
+	border-radius: 10px;
+	border: 5px solid #008000;
+	float:right;
+	height: 1000px;
+	width: 700px;
+}
+
+
+
+
+#piepagina{
+	background-image:url(../imagenes/transpBlack90.png);
+	background-repeat:repeat;
+	height:100px;
+	border: 4px solid #ff8000;
+	border-radius:10px;
+}
+
+#validator{
+	float:right;
+}
+#recomendacion{
+	font-size:15px;
+	padding:10px;
+	color: #FFFFFF ;
+	font-weight:900;
+	float:left;
+	text-align: center;
+}
+
+#datos{
+	text-align:center;
+	color:#FFFFFF;
+	font-size:18px;
+	
+}
+
+
+.nofloat{
+	clear:both;
+}
+
+
+#menu * { margin: 0px;
+padding: 0px; outline: 0;
+}
+
+
+
+
+#menu {  text-align: center;
+	font-size: 0.7em;
+	margin: 20px;
+}
+
+#menu ul { 
+	list-style-type: none;
+	float: left;
+}
+
+#menu ul li.nivel1 { 
+	width: 162px;
+}
+
+#menu ul li.primera { 
+	border-top: solid 3px #FFFFFF;
+	border-top-left-radius:2px;
+	border-top-right-radius:2px;
+}
+
+#menu ul li a {
+	display: block;
+	text-decoration: none;
+	color: #fff;
+	background-color: #000;
+	border: solid 3px #fff;
+	border-top: none;
+	padding: 8px;
+	position: relative;
+}
+
+#menu ul li:hover {
+	position: relative;
+	background-color: #6CC;
+	color: #000;
+}
+
+#menu ul li a:hover, #menu ul li:hover > a.nivel1 {
+	background-color: #C0C0C0 ;
+	color: #000;
+	position: relative;
+}
+
+#menu ul li a.nivel1 {
+	display: block!important;
+	display: none;
+	position: relative;
+}
+
+#menu ul li ul {
+	display: none;
+}
+
+#menu ul li a:hover ul, #menu ul li:hover > ul {
+	display: block;
+	position: absolute;
+	left: 161px;
+	top:-1px!important;
+	top: -31px;
+}
+
+#menu ul li ul li a {
+	width: 144px;
+	background-color: #000000;
+	color: #FFFFFF;
+}
+
+#menu ul li ul li a:hover {
+	position: relative;
+	background-color: #c0c0c0;
+	color: #000;
+}
+
+iframe{
+	width:100%;
+	height: 100%;
+	border:none;
+}

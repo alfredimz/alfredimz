@@ -1,0 +1,84 @@
+body {
+background-image:url(imagenes/fondo1.jpg);
+background-position:center;
+background-repeat:repeat;
+padding-top: 15px;
+}
+
+#contenido{
+	margin: 10px auto;
+	text-align: left;
+	background-image:url(imagenes/papel2.jpg);
+	background-repeat:repeat;
+	width:600px;
+	padding: 10px 10px 10px 10px;
+	
+}
+
+#contenidocentral{
+	padding: 10px 20px;
+	width: 550px;
+}
+
+#logo
+{
+	position:fixed;
+	bottom:50px;
+	left: 50px;
+}
+
+#buho{
+	width: 200px;
+	height: 200px;
+}
+
+h1{
+	font-family:"Courier New", Courier, monospace;
+	text-align:center;
+    color:#804040;
+}
+
+p{
+   font-family:"Lucida Sans Typewriter";
+   text-align:justify;
+   font-size:14px;
+	
+}
+
+.importante{
+	text-align:center;
+	 font-weight:bold;
+	 color:#0000a0
+	
+	
+}
+br{
+	text-align:center;
+	font-family:"Comic Sans MS";
+	font-size:14px;
+	font-weight: bold;
+	
+}
+
+h2{
+	text-align:center;
+	font-family:"Comic Sans MS";
+	font-size:medium;
+	font-weight: bold;
+	color:#0000ff;
+	
+}
+
+.unico{
+	
+	text-align:center;
+	font-family:"Arial Black";
+	font-size:15px;
+	color: #ff0000;
+}
+
+#validator{
+	position:fixed;
+	bottom:5px;
+	right: 5px;
+}

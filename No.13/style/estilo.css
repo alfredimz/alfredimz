@@ -1,0 +1,239 @@
+@font-face{
+	font-family:"BurdinCasual";
+	src:url(../fuentes/BurbinCasualNC.ttf) format("truetype");
+}
+
+@font-face{
+	font-family:"ClaireHand";
+	src: url(../fuentes/ClaireHandRegular.otf) format("opentype");
+}
+
+@font-face{
+	font-family:"FromWhereYouAre";
+	src: url(../fuentes/FromWhereYouAre.ttf) format("truetype");
+}
+
+@font-face{
+	font-family:"Helwoodica";
+	src: url(../fuentes/Helwoodica.otf) format("opentype");
+}
+
+body {
+background-image: url(../imagenes/fondo4.GIF);
+background-repeat: repeat;
+}
+
+#contenedorprincipal{
+	margin: 0px auto;
+	text-align:left;
+	width:800px;	
+}
+
+#cabecera{
+	overflow:hidden;
+	border: 5px solid #000;
+	border-radius:30px;
+	margin-top:20px;
+	margin-bottom:20px;
+	padding:20px 10px 20px 10px;
+	background-image:url(../imagenes/fondo1.jpg);
+}
+
+#imagenestrellaizq{
+	float:left;
+}
+
+#imagenestrellader{
+float:right;
+
+}
+
+h1{
+	font-family:"BurdinCasual";
+	margin:2px;
+	color:#000;
+	text-shadow: 0.2em 0.5em 0.1em #ffff00,
+	             -0.3em 0.1em 0.1em #ffff00,
+	             0.4em -0.3em 0.1em #ffff00;
+	font-size:40px; 
+	letter-spacing:3px;
+}
+
+#tituloprincipal{
+padding:18px 23px;
+margin:0px;
+height:100px;
+float:left;
+}
+
+#cuerpo{
+	
+}
+
+
+#contenedorseccion{
+	margin:30px 10px 2px 10px;
+	border:4px solid #000000;
+	border-radius: 10px;
+	
+}
+
+
+.primersitio{
+	float:left;
+	width: 550px;
+	background-image:url(../imagenes/transpBlack75.png);
+	
+}
+
+.sitios{
+	border: 3px solid #000;
+	border-radius:20px;
+	overflow: hidden;
+	margin:20px;
+	background-image:url(../imagenes/fondo1.jpg);
+	color:#FFFFFF;
+}
+
+.titulolateral{
+	float:left;
+	width: 50px;
+	
+}
+
+h2{
+	
+	font-family: "Helwoodica";
+	font-size:40px;
+	letter-spacing:40px;
+	width:1em;
+	
+}
+
+.primersitio{
+	float:left;
+	width:680px;
+	border: 3px solid #000;
+	margin: 20px;
+	
+}
+
+h3{
+	font-family:"ClaireHand";
+	font-size:25px;
+	margin:2px;
+	text-align:center;
+}
+
+.imagen1{
+	float:left;
+	padding:5px 0px 5px 10px;
+	margin: 50px 10px 10px 10px;
+}
+
+.informacion1{
+	float:right;
+	font-family:"Century Gothic";
+	font-size:20px;
+	width:400px;
+	padding:10px 10px 10px 0px;
+}
+
+h4{
+	text-align:center;
+	font-family:"ClaireHand";
+	font-size:15px;
+	margin:2px;
+}
+
+p{
+	text-align: justify;
+}
+.secundariossitios{
+	width: 680px;
+	
+	overflow: hidden;
+	margin-left:20px;
+	margin-bottom:20px;
+}
+
+.secundarioprimero{
+	float:left;
+	margin:10px;
+	height:500px;
+	width:200px;
+	border:3px solid #000000;
+	background-image:url(../imagenes/transpBlack75.png);
+}
+
+.imagen2{
+	float:left;
+	padding:10px 0px 0px 10px;
+}
+
+.informacion2{
+	
+	font-family:"Century Gothic";
+	font-size:15px;
+	padding:10px;
+}
+
+.secundariosegundo{
+	float:left;
+	margin:10px;
+	width:200px;
+	height:500px;
+	border:3px solid #000000;
+	background-image:url(../imagenes/transpBlack75.png);
+	
+}
+
+.secundariotercero{
+	float:right;
+	margin:10px;
+	height:500px;
+	width:200px;
+	border:3px solid #000000;
+	background-image:url(../imagenes/transpBlack75.png);
+}
+
+.nofloat{
+	clear:both;
+}
+
+#piepagina{
+	background-image:url(../imagenes/fondo1.jpg);
+	background-repeat:repeat;
+	height:100px;
+	border: 4px solid #000;
+	border-radius:10px;
+	
+}
+
+#validator{
+	float:right;
+}
+#recomendacion{
+	font-size:15px;
+	padding:10px;
+	color: #FFFFFF ;
+	font-weight:900;
+	float:left;
+	text-align: center;
+}
+
+
+#datos{
+	
+	font-size:18px;
+	color:#000;
+	width:300px;
+	padding-left:300px;
+}
+
+#datos p {
+	text-align:center;
+	color:#000;
+	font-weight:bolder;
+}
+

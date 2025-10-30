@@ -1,0 +1,144 @@
+body {
+
+background-image:url(imagenes1/fondo.jpg);
+background-position:center;
+background-repeat:repeat;
+padding-top: 15px;
+}
+
+#contenedor{
+	margin: 10px auto;
+	text-align: left;
+	background-color:#FFFFFF;
+	width:900px;
+}
+
+#contenido{
+	padding: 10px 20px;
+	width: 400px;
+	
+	float: right;
+}
+
+#contenido2{
+	
+	float:left;
+	width:420px;
+	height: 590px;
+	text-align:center;
+	vertical-align: middle;
+}
+
+#cabecera{
+	background-color: #0080c0;
+	height:200px;
+	vertical-align: middle;
+}
+
+#logo{
+	width: 500px;
+	height: 178px;
+	float:right;
+	padding-top:50px;
+}
+
+#tituloprincipal{
+	float: left;
+	width: 200px;
+    height: 200px;
+    vertical-align: middle;
+    font-family:"Maiandra GD";
+    font-size: 20px;
+    padding-left: 100px;
+ 
+}
+#menu{
+	height: 35px;
+	background-color: #0000ff;
+}
+
+#nav{
+	height:35px;
+	margin: 0 0 15px 0;
+}
+
+#menu ul{
+	padding-top:5px;
+	list-style:none;
+	word-spacing:45px;
+	text-align: center;
+}
+
+#menu ul li{
+	display: inline;
+}
+
+#menu a{
+	text-decoration: none;
+	color: #000000;
+	font-weight:bold;
+	font-size: 22px;
+	background-color: red;
+	border-color:#000000;
+	border-style:solid;
+	border-width:3px;
+}
+
+
+
+#menu a:hover{
+	color: #FFFFFF;
+	font-weight:bold;
+	font-size: 22px;
+    background-color: red;
+    border-color:#000000;
+    border-style:solid;
+	border-width:3px;
+	
+}
+
+.nofloat{
+	clear:both;
+}
+
+.imgcontent{
+	
+	vertical-align: middle;
+    padding: 5px 5px 5px 5px;
+    
+}
+
+#pie{
+	color: #000000;
+	margin: 56px 0;
+	height: 45px;
+	background-color: #0080c0;
+	text-align: center;
+}
+
+p{
+	color:#000000;
+	font-family:"Book Antiqua";
+}
+
+#imglateral{
+	width: 400px;
+	height: 360px;
+}
+
+.imgcontent{
+	width:410px;
+	height: 590px;
+	text-align:center;
+	vertical-align:middle;
+	padding-top: 100px;
+	
+}
+
+#infopie{
+	float:left;
+}
+#validatorlogo{
+	float:right;
+}
+
